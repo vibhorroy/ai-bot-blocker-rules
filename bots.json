@@ -1,0 +1,30 @@
+{
+  "updated": "2026-12-29",
+  "source": "https://bestwebhostguide.com/ai-bot-blocker",
+  "default_block_categories": ["scraper", "training"],
+  "bots": [
+    { "token": "Bytespider", "owner": "ByteDance / TikTok", "category": "scraper", "respects_robots_txt": "inconsistent" },
+    { "token": "CCBot", "owner": "Common Crawl", "category": "scraper", "respects_robots_txt": "yes" },
+    { "token": "Amazonbot", "owner": "Amazon", "category": "scraper", "respects_robots_txt": "partial" },
+    { "token": "Meta-ExternalAgent", "owner": "Meta", "category": "scraper", "respects_robots_txt": "yes" },
+    { "token": "PetalBot", "owner": "Huawei", "category": "scraper", "respects_robots_txt": "inconsistent" },
+    { "token": "Diffbot", "owner": "Diffbot", "category": "scraper", "respects_robots_txt": "partial" },
+    { "token": "ImagesiftBot", "owner": "ImageSift / Hive", "category": "scraper", "respects_robots_txt": "yes" },
+    { "token": "GPTBot", "owner": "OpenAI (Training)", "category": "training", "respects_robots_txt": "yes" },
+    { "token": "ClaudeBot", "owner": "Anthropic (Training)", "category": "training", "respects_robots_txt": "yes" },
+    { "token": "anthropic-ai", "owner": "Anthropic", "category": "training", "respects_robots_txt": "yes" },
+    { "token": "Google-Extended", "owner": "Google Gemini Training", "category": "training", "respects_robots_txt": "yes" },
+    { "token": "Applebot-Extended", "owner": "Apple Intelligence Training", "category": "training", "respects_robots_txt": "yes" },
+    { "token": "cohere-ai", "owner": "Cohere", "category": "training", "respects_robots_txt": "yes" },
+    { "token": "FacebookBot", "owner": "Meta Training", "category": "training", "respects_robots_txt": "yes" },
+    { "token": "OAI-SearchBot", "owner": "OpenAI ChatGPT Search", "category": "aisearch", "respects_robots_txt": "yes" },
+    { "token": "ChatGPT-User", "owner": "OpenAI Live Browsing", "category": "aisearch", "respects_robots_txt": "yes" },
+    { "token": "PerplexityBot", "owner": "Perplexity Search", "category": "aisearch", "respects_robots_txt": "yes" },
+    { "token": "Perplexity-User", "owner": "Perplexity Live Fetch", "category": "aisearch", "respects_robots_txt": "yes" },
+    { "token": "Claude-SearchBot", "owner": "Anthropic Search", "category": "aisearch", "respects_robots_txt": "yes" },
+    { "token": "AhrefsBot", "owner": "Ahrefs", "category": "seo", "respects_robots_txt": "yes" },
+    { "token": "SemrushBot", "owner": "Semrush", "category": "seo", "respects_robots_txt": "yes" },
+    { "token": "MJ12bot", "owner": "Majestic", "category": "seo", "respects_robots_txt": "yes" },
+    { "token": "DotBot", "owner": "Moz", "category": "seo", "respects_robots_txt": "yes" }
+  ]
+}

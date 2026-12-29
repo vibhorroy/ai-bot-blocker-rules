@@ -1,0 +1,9 @@
+# AI Bot Blocker Rules for Caddy v2 — import inside your site block
+# Source: https://bestwebhostguide.com/ai-bot-blocker
+
+(block_ai_bots) {
+    @ai_bots {
+        header_regexp User-Agent (?i)(Bytespider|CCBot|Amazonbot|Meta-ExternalAgent|PetalBot|Diffbot|ImagesiftBot|GPTBot|ClaudeBot|anthropic-ai|Google-Extended|Applebot-Extended|cohere-ai|FacebookBot)
+    }
+    respond @ai_bots 403
+}

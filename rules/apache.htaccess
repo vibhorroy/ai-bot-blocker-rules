@@ -1,0 +1,13 @@
+# BEGIN AI Bot Blocker Rules (Apache / LiteSpeed)
+# Source: https://bestwebhostguide.com/ai-bot-blocker
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_USER_AGENT} (Bytespider|CCBot|Amazonbot|Meta-ExternalAgent|PetalBot|Diffbot|ImagesiftBot|GPTBot|ClaudeBot|anthropic-ai|Google-Extended|Applebot-Extended|cohere-ai|FacebookBot) [NC]
+RewriteRule ^ - [F,L]
+</IfModule>
+
+# Optional WordPress xmlrpc.php hardening
+<Files xmlrpc.php>
+Require all denied
+</Files>
+# END AI Bot Blocker Rules

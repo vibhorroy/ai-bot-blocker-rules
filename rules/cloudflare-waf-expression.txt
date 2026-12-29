@@ -1,0 +1,15 @@
+(http.user_agent contains "Bytespider") or
+(http.user_agent contains "CCBot") or
+(http.user_agent contains "Amazonbot") or
+(http.user_agent contains "Meta-ExternalAgent") or
+(http.user_agent contains "PetalBot") or
+(http.user_agent contains "Diffbot") or
+(http.user_agent contains "ImagesiftBot") or
+(http.user_agent contains "GPTBot") or
+(http.user_agent contains "ClaudeBot") or
+(http.user_agent contains "anthropic-ai") or
+(http.user_agent contains "Google-Extended") or
+(http.user_agent contains "Applebot-Extended") or
+(http.user_agent contains "cohere-ai") or
+(http.user_agent contains "FacebookBot") or
+(http.request.uri.path eq "/xmlrpc.php")
